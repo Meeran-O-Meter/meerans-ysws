@@ -6,10 +6,9 @@
     <title>Meeran's YSWS</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="./Favicon.svg">
-    <script src="./script.js"></script>
 </head>
 <body>
-    <div class="home-container">
+    <section class="home-container">
         <p class="home-title">WELCOME TO MEERAN'S YSWS</p>
 
         <div class="intro-containers">
@@ -22,8 +21,7 @@
                 <p class="container-title">SO, HERE’S HOW IT WORKS</p>
                 <p class="container-description">It’s simple once you get it: You log in, press a button, and earn 1 hour per click.</p>
                 <p class="container-description" style="font-size:2rem;">....</p> 
-                <p class="container-title">THAT’S IT</p> 
-                <p class="container-description">Exchange it for an item in the shop, and it’ll totally get shipped to your real address irl!</p>
+                <p class="container-title">THAT’S IT</p>
             </div>
 
             <div class="container-intro">
@@ -33,10 +31,61 @@
         </div>
 
         <div class="button-container">
-                <button class="lock-in">LOCK IN</button>
+                <button id="lockButton" class="lock-in">LOCK IN</button>
                 <p class="button-description">That's the login button, for the...uncultured people</p>
         </div>
-    </div>
-    
+    </section>
+
+
+    <section id="signSection" class="sign-section">
+        
+        <div class="two-container">
+            <div class="sign-up-container">
+                <div class="sign-up-sub-container">
+                    <p class="sign-up-title">TOTALLY SECURE SIGN-UP</p>   
+
+                    <div class="input-container">
+                        <input style="margin-bottom: 0.75vh;" class="input-bar" required type="text" placeholder="Name">
+                        <br> <label class="input-description">MUST be your legal name</label>
+                    </div>
+
+                    <input class="input-bar" required type="text" placeholder="Password">
+
+                    <div class="input-container">
+                        <input style="margin-bottom: 0.75vh;" class="input-bar" required type="text" placeholder="Verify Password">
+                        <br><label class="input-description">As lazy people, we shouldn’t have to remember passwords. This is why the only password accepted is 1234. Don’t worry, it’s absolutely secure</label>    
+                    </div>
+
+                </div>
+                <button class="button-design" id="signUpButton">Sign me up</button>
+            </div>
+
+            <div class="sign-up-container">
+                <div class="sign-up-sub-container">
+                    <p class="sign-up-title">TOTALLY SECURE SIGN-IN</p>   
+
+                    <div class="input-container">
+                        <input style="margin-bottom: 0.75vh;" class="input-bar" required type="text" placeholder="Name">
+                        <label class="input-description">MUST be your legal name</label>
+                    </div>
+
+                    <div class="input-container">
+                        <input style="margin-bottom: 0.75vh;" class="input-bar" required type="text" placeholder="Password">
+                        <label class="input-description">Passwords are kept highly secure in this site.</label>    
+                    </div>
+
+                </div>
+                <button class="button-design" id="signUpButton">Sign me in</button>
+            </div> 
+
+        </div>
+
+        
+        
+
+
+    </section>
+
+    <script src="./script.js"></script>
 </body>
 </html>
