@@ -1,9 +1,43 @@
 //Redirecting za user the sign in/up section that they literally would've reached if they scrolled, like 1cm.
 document.getElementById("lockButton").addEventListener("click", () => {
-window.location.href = "#signSection";
+    document.getElementById("authSection").scrollIntoView(
+        {behavior: "smooth"}
+    )
 });
 
-//
+// Sign up logic gogogogo
+const signUpForm = document.getElementById("signUpForm");
+
+signUpForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    alert("No refereshing happened, hell yeah!");
+
+    //Grabbing za user dataaaaa
+    const userName = document.getElementById("signUpName").value.trim();
+    const password = document.getElementById("signUpPassword").value.trim();
+    const confirmPassword = document.getElementById("signUpPasswordConfirm").value.trim();
+    alert( password + userName + confirmPassword);
+
+    //Checking the password i'm so hyped rn, this so fun
+    //userName is empty
+    if (userName === "") {
+        alert("Nuh uh, you can't be incognito! Enter your legal name please :)")
+    }
+    //Password isn't 1234
+    if (password !== "1234"){
+        alert("Not so lazy! At least read the instructions silly, only 1234 is accepted as your password.")
+    }
+    //Passwod Confirmation
+    if (password !== confirmPassword) {
+        alert("Nope! Please check both passwords are identical!");
+        return;
+    }
+
+    //Storing the user data!
+    const name = {name: userName, hours: 0};
+    localStorage.setItem("UserData", JSON.stringify(name));
+});
+
 
 
 

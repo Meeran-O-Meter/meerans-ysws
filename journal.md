@@ -42,3 +42,41 @@ Lalalala, here's what I got done.
 3. Input bar again, adjusted the padding for the content, along with adding and styling the placeholders.
 4. Adjusted the gap between input divs.
 5. Submit buttons! They weren't styled sooo...I also added active and hover states of course.
+
+
+*JS:*
+I fixed the Lock In button so it actually redirects the user. The windows.location.href wasn't working, so I swapped it for .scrollIntoView() with a smooth transition. Hell yeah!
+
+Disclaimer: I just had to hard refresh the page, but I only realized that after changing the code so...let's keep that between us.
+
+![image](https://cdn.hackclub.com/01a235e3-ddf3-7af9-8933-43254f44aa45/paste-1796200453534.png)
+
+See ya in za next one
+Love,
+Meeran
+
+# 2 December 2026
+## JS: Auth Section: Sign Up Form
+
+Alright, I lowkey took baby steps since this is like.. my first Auth logic ever :yay:
+
+1. Prevent the screen from reloading. Reading on forms, apparently submitting a form usually refreshes the webpage and remove any input data, so I went ahead and removed it using event.preventDefault(), testing it out with an alert in the eventlistener function. Cool stuff!
+
+2. Next, I worked on grabbing the data the user entered. I made constants for the name and 2 password inputs, and used .value() to get their contents. I also went ahead and implemented .trim() to get rid of the empty spaces. I used alert again to display the three values, and lo and behold, they worked!
+
+3. Enter the stage, conditonals :) Since any password is currently accepted, I need to make sure the system only accepts "1234". I added if statements with comparisons of the password to the ideal one(1234, duh)
+I really didn't realize order matters. Good thing the brain often levels up from time to time(unlike my chances for the phoken)
+
+4. Now for the fun part: saving user data. I'm not using databases just yet, so everything will be in localStorage! I first created an Object to store the userName, and hours (always set at zero, since every user has 0h at the beginning). Then, I just stringified it since objects can't be stored in localStorage. Checking the Application tab on the Inspect Menu showed it works, so YAY
+
+
+![image](https://cdn.hackclub.com/01a2364e-6581-7f9e-90a2-d5fdeff62510/paste-1796207435067.png)
+![image](https://cdn.hackclub.com/01a2364f-1472-7f8c-8bec-2caeed76e567/paste-1796207481434.png)
+![image](https://cdn.hackclub.com/01a23655-f672-7790-9963-bdc2742c59d6/paste-1796207931656.png)
+![image](https://cdn.hackclub.com/01a23658-8984-786b-860d-fd9c92ffa93d/paste-1796208101343.png)
+
+That's it for this commit, see thee in the next one
+
+
+Love,
+Meeran

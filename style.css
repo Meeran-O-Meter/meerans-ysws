@@ -105,6 +105,7 @@ html{
     flex-direction: row;
     justify-content: center;
     align-items: stretch;
+    margin-bottom: 10vh;
 }
 
 .auth-div{
