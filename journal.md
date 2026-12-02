@@ -80,3 +80,28 @@ That's it for this commit, see thee in the next one
 
 Love,
 Meeran
+
+
+# 2 December 2026
+## JS: Auth Section: Sign In form
+
+Man, this was so much fun.
+
+1. I made constants to store the values of the sign in input bars, trimming and it and all.
+2. It was just like last time, I made sure to prevent the website from reloading automatically.
+3. I stored the userData object in another constant so I could parse it easily and access userData.name
+4. Using the latter, I went ahead and compared it to the username the user inputted for sign in. If it didn't match, an alert showed up.
+5. I did the same for the password. Since it's really just 1234, I didn't bother storing it in the object lol.
+6. Finally, once everything is validated and verified, the <main> element is hidden, and the user section's shown. Fun stuff!
+
+I also made small changes, like changing the input bars' type for the password ones. It hides the characters now.
+
+![image](https://cdn.hackclub.com/01a236d6-906c-70dd-99f4-caf330e36708/paste-1796216359383.png)
+![image](https://cdn.hackclub.com/01a236d6-f0ea-7bc3-af2b-00ee876c0b06/paste-1796216385138.png)
+![image](https://cdn.hackclub.com/01a236d7-32b8-705f-a3c1-0cf15ced63c4/paste-1796216402034.png)
+![image](https://cdn.hackclub.com/01a236d7-dbb5-793c-a346-eec134e754ee/paste-1796216445513.png)
+
+Gah, I'm so excited to ship this. See you soon for the home sections.
+
+Love,
+Meeran

@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <main>
+    <main id="main">
         <section class="home-container">
             <p class="home-title">WELCOME TO MEERAN'S YSWS</p>
 
@@ -48,10 +48,10 @@
                         <label for="signUpName" class="input-label">MUST be your legal name</label>
                     </div>
                     <div class="input-div">
-                        <input placeholder="Password" id="signUpPassword" type="text" class="input-bar">
+                        <input placeholder="Password" id="signUpPassword" type="password" class="input-bar">
                     </div>
                     <div class="input-div">
-                        <input placeholder="Confirm Password" id="signUpPasswordConfirm" type="text" class="input-bar">
+                        <input placeholder="Confirm Password" id="signUpPasswordConfirm" type="password" class="input-bar">
                         <label for="signUpPassword" class="input-label">As lazy people, we shouldn’t have to remember passwords. This is why the only password accepted is 1234. Don’t worry, it’s absolutely secure</label>
                     </div>
                 </form>
@@ -65,14 +65,18 @@
                         <label for="signInName" class="input-label">MUST be your legal name</label>
                     </div>
                     <div class="input-div">
-                        <input placeholder="Password" id="signInPassword" type="text" class="input-bar">
+                        <input placeholder="Password" id="signInPassword" type="password" class="input-bar">
                         <label for="signInPassword" class="input-label">Passwords are kept highly secure in this site.</label>
                     </div>
                 </form>
-                <button form="signInForm" class="auth-button" type="submit">Sign me i   n</button>
+                <button form="signInForm" class="auth-button" type="submit">Sign me in</button>
             </div>
         </section>
     </main>
+
+    <section style="display: none;" id="home" class="home">
+        <p class="hi">User redirected, hell YEAH</p>
+    </section>
 
 
     <script defer src="./script.js"></script>

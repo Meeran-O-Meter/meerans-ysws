@@ -35,8 +35,41 @@ signUpForm.addEventListener("submit", (event) => {
 
     //Storing the user data!
     const name = {name: userName, hours: 0};
-    localStorage.setItem("UserData", JSON.stringify(name));
+    localStorage.setItem("userData", JSON.stringify(name));
 });
+
+//Now, sign in.
+const signInForm = document.getElementById("signInForm");
+
+signInForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const signInUserName = document.getElementById("signInName").value.trim();
+    const signInPassword = document.getElementById("signInPassword").value.trim();
+    console.log(signInUserName);
+
+    //Let's go gamb--I mean validate!
+    const userData = JSON.parse(localStorage.getItem("userData"));
+    if (!userData){
+        alert("No user accounts found, please create a new one.")
+    }
+
+    if (signInUserName !== userData.name){
+        alert("incorrect username, please try again, or sign up a new account");
+        return;
+    };
+
+    if (signInPassword !== "1234") {
+        alert("Incorrect password, how the hell did you manage to forget it?");
+        return;
+    };
+
+    //Logging in gogogogo
+    document.getElementById("main").style.display = "none";
+    document.getElementById("home").style.display = "block";
+
+});
+
+
 
 
 
