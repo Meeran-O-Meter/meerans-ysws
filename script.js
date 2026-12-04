@@ -5,37 +5,58 @@ document.getElementById("lockButton").addEventListener("click", () => {
     )
 });
 
+let isLoggedIn = localStorage.getItem("isLoggedIn");
+LoggedIn()
+
+//Keeping the user logged in
+function LoggedIn(){
+    if (isLoggedIn === "true"){
+        document.getElementById("main").style.display = "none";
+        document.getElementById("home").style.display = "block";
+    };
+    if (isLoggedIn === "false"){
+        document.getElementById("main").style.display = "block";
+        document.getElementById("home").style.display = "none";
+    };
+}
+
+
+
 // Sign up logic gogogogo
 const signUpForm = document.getElementById("signUpForm");
+let alertText = document.getElementById("alertText");
 
 signUpForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    alert("No refereshing happened, hell yeah!");
 
     //Grabbing za user dataaaaa
     const userName = document.getElementById("signUpName").value.trim();
     const password = document.getElementById("signUpPassword").value.trim();
     const confirmPassword = document.getElementById("signUpPasswordConfirm").value.trim();
-    alert( password + userName + confirmPassword);
 
     //Checking the password i'm so hyped rn, this so fun
     //userName is empty
-    if (userName === "") {
-        alert("Nuh uh, you can't be incognito! Enter your legal name please :)")
+    if (userName.trim() === "") {
+        alertText.textContent = "Nuh uh, you can't be incognito! Enter your legal name please :)";
+        return;
     }
     //Password isn't 1234
     if (password !== "1234"){
-        alert("Not so lazy! At least read the instructions silly, only 1234 is accepted as your password.")
+        alertText.textContent = "Not so lazy! At least read the instructions silly, only 1234 is accepted as your password.";
+        return;
     }
     //Passwod Confirmation
     if (password !== confirmPassword) {
-        alert("Nope! Please check both passwords are identical!");
+        alertText.textContent = "Nope! Please check both passwords are identical!";
         return;
     }
 
     //Storing the user data!
     const name = {name: userName, hours: 0};
     localStorage.setItem("userData", JSON.stringify(name));
+    localStorage.setItem("isLoggedIn", "true");
+    LoggedIn();
+    window.location.reload();
 });
 
 //Now, sign in.
@@ -50,24 +71,28 @@ signInForm.addEventListener("submit", (event) => {
     //Let's go gamb--I mean validate!
     const userData = JSON.parse(localStorage.getItem("userData"));
     if (!userData){
-        alert("No user accounts found, please create a new one.")
+        alertText.textContent = "No user accounts found, please create a new one.";
+        return;
     }
 
     if (signInUserName !== userData.name){
-        alert("incorrect username, please try again, or sign up a new account");
+        alertText.textContent = "incorrect username, please try again, or sign up a new account";
         return;
     };
 
     if (signInPassword !== "1234") {
-        alert("Incorrect password, how the hell did you manage to forget it?");
+        alertText.textContent = "Incorrect password, how the hell did you manage to forget it?";
         return;
     };
 
     //Logging in gogogogo
-    document.getElementById("main").style.display = "none";
-    document.getElementById("home").style.display = "block";
+    alertText.textContent = "";
+    localStorage.setItem("isLoggedIn", "true");
+    LoggedIn();
+    window.location.reload();
 
 });
+
 
 
 

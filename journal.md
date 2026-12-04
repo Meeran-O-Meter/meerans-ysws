@@ -105,3 +105,22 @@ Gah, I'm so excited to ship this. See you soon for the home sections.
 
 Love,
 Meeran
+
+
+# 4 December 2026
+## Saving Logins
+
+I decided to start this part on the 2nd and complete it on the 3rd, but I was unfortunately attacked viciously by cramps yesterday. Anyways,
+1. I made a boolean var where isLoggedIn is saved in localStorage without a set value in the beginning
+2. Then I made a function loggedIn() where it checks the state of the boolean var and changes the display style of <main> and the home section based on its value
+3. When signing up and loggin in is submitted and sucessful, isLoggedIn is set to true, and the loggedIn() function is called right under it. Finally, a window.location.reload is called so the new value of loggedIn is checked.
+
+
+And will you look at that? Saving the user's logging status is all done.
+![image](https://cdn.hackclub.com/01a2405e-3eda-7e52-bc81-6976c25aa3f4/paste-1796376246175.png)
+![image](https://cdn.hackclub.com/01a2405e-70ef-7a27-88fe-6602deb27596/paste-1796376260372.png)
+![image](https://cdn.hackclub.com/01a2405e-a5db-7456-935f-67abd60a4a8a/paste-1796376273938.png)
+
+
+Love,
+Meeran

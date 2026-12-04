@@ -106,6 +106,7 @@ html{
     justify-content: center;
     align-items: stretch;
     margin-bottom: 10vh;
+    flex-wrap: wrap;
 }
 
 .auth-div{
@@ -208,5 +209,17 @@ html{
 
 .auth-button:hover{
     background-color: #eab24a;
+    cursor: pointer;
+}
+
+.alert-text{
+    color: #e53f3c;
+    font-size: 1.5rem;
+    margin-top: -2rem;
+    text-align: center;
+}
+
+.alert-text:hover{
+    content: "Whatchu hovering over me for???";
     cursor: pointer;
 }
