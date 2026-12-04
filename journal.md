@@ -124,3 +124,22 @@ And will you look at that? Saving the user's logging status is all done.
 
 Love,
 Meeran
+
+# 4 December 2026
+## Changing the alert system
+
+Right now, when there's a user error, an alert is shown on the browser itself during sign up. I figured I might as well add a designated alert element to make it feel more polished. *waves magic wand* Would you look at that? Past me already struggled with making it and on styling in on the 2nd but forgot to journal it. Good job, past Me(eran).
+
+I'm just gonna style it a little more and make sure everything's good in script.js
+
+1. I made sure alertText's contents were all reset when any form submits
+2. I changed its styling just a little
+3. I added a scrolling into view behavior when an alert is triggered, since the error message wasn't initially into view.
+4. I checked if every alert was replaced and nothing went missing, duh!
+
+
+
+That's the Auth and Intro section officially done! Next up's the home section/stats section. Just two pages left, gah.
+
+Love,
+Meeran

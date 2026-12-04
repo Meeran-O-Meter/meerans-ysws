@@ -213,13 +213,12 @@ html{
 }
 
 .alert-text{
-    color: #e53f3c;
+    color: #9c3634;
     font-size: 1.5rem;
-    margin-top: -2rem;
     text-align: center;
 }
 
-.alert-text:hover{
+.alert-text:hover::after{
     content: "Whatchu hovering over me for???";
     cursor: pointer;
 }

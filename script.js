@@ -25,9 +25,11 @@ function LoggedIn(){
 // Sign up logic gogogogo
 const signUpForm = document.getElementById("signUpForm");
 let alertText = document.getElementById("alertText");
+alertText.textContent = "";
 
 signUpForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    alertText.textContent = "";
 
     //Grabbing za user dataaaaa
     const userName = document.getElementById("signUpName").value.trim();
@@ -38,16 +40,19 @@ signUpForm.addEventListener("submit", (event) => {
     //userName is empty
     if (userName.trim() === "") {
         alertText.textContent = "Nuh uh, you can't be incognito! Enter your legal name please :)";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     }
     //Password isn't 1234
     if (password !== "1234"){
         alertText.textContent = "Not so lazy! At least read the instructions silly, only 1234 is accepted as your password.";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     }
     //Passwod Confirmation
     if (password !== confirmPassword) {
         alertText.textContent = "Nope! Please check both passwords are identical!";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     }
 
@@ -63,25 +68,28 @@ signUpForm.addEventListener("submit", (event) => {
 const signInForm = document.getElementById("signInForm");
 
 signInForm.addEventListener("submit", (event) => {
+    alertText.textContent = "";
     event.preventDefault();
     const signInUserName = document.getElementById("signInName").value.trim();
     const signInPassword = document.getElementById("signInPassword").value.trim();
-    console.log(signInUserName);
 
     //Let's go gamb--I mean validate!
     const userData = JSON.parse(localStorage.getItem("userData"));
     if (!userData){
         alertText.textContent = "No user accounts found, please create a new one.";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     }
 
     if (signInUserName !== userData.name){
         alertText.textContent = "incorrect username, please try again, or sign up a new account";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     };
 
     if (signInPassword !== "1234") {
         alertText.textContent = "Incorrect password, how the hell did you manage to forget it?";
+        document.getElementById("alertText").scrollIntoView({behavior: "smooth"});
         return;
     };
 
