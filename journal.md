@@ -143,3 +143,28 @@ That's the Auth and Intro section officially done! Next up's the home section/st
 
 Love,
 Meeran
+
+
+# 4 December 2026
+## Home Page
+
+Did anyone say home page? That's right, nobody did. Anyhow, this section's stuff:
+
+*HTML:*
+1. Stats Div:
+2. Stats for Name, Password and hours earned, each with a label and description
+3. A shop button, that links you directly to the page that was just one scroll away
+4. The famous, one and only...EARN BUTTONNNNNNN: active, hover, normal states, you name em
+5. And its descriptions of course.
+
+*CSS:*
+1. The home page title yayaay
+2. The stats container: just a simple border and center alignment on itself and its children
+3. The stats block themselves: the names, password, hours and their descriptions
+4. The earn div, with the button's 3 states and labels.
+
+That's it! Next up will be the JS for showing true stats and starting the hours counter. Let's gooooo
+![image](https://cdn.hackclub.com/01a240f0-ca54-7fa1-beb4-65fddaa37cbc/paste-1796385849949.png)
+
+Love,
+Meeran
