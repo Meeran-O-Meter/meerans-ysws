@@ -168,3 +168,37 @@ That's it! Next up will be the JS for showing true stats and starting the hours 
 
 Love,
 Meeran
+
+
+# 5 December 2026
+## Shop Section
+
+
+Sooooo, I kinda forgot I had to make the stats real and got started on the shop lol. I was like halfway in, so what other choice did I have but ✦continue✦?
+
+*HTML:*
+1. The shop <section>
+2. Section title
+3. Shop items grid 
+4. Individual Shop Item Div
+5. Shop Item Name, Hours, Image, and Buy Button
+6. I added a fixed position balance of hours gained on the screen
+
+*CSS:*
+1. Styled the section title
+2. Styled the grid section, adding a minmax width to each shop item div so it doesn't take too much space on a phone, while being big enough for a desktop
+3. The shop item image was centered, with the button and hours set at the bottom. As for the title, just a simple underline and font-size yeah?
+4. I styled the balance to always stay on the top right of the screen, and added a lil design. Impromptu addition hehe.
+5. I also disabled the 4th shop item, hehe. It's meant to be, after all eh?
+6. The buy button, hover, active and normal state: the usual~
+
+Man did CSS take a while. This was my first time working with grid too. 
+Worth it though! Learnt a lot. I also added id's to each shop item button, since there's only 6. We'll leave Arrays for another day.
+
+I'll fix up the stats in the next one, pinky promise.
+
+![image](https://cdn.hackclub.com/01a247b6-7010-7bcb-9e01-4fddc1dfadd5/paste-1796499467291.png)
+![image](https://cdn.hackclub.com/01a247b6-8bfe-7835-bc2f-9303feba6f11/paste-1796499474658.png)
+
+Love,
+Meeran

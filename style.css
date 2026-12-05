@@ -137,9 +137,8 @@ html{
     min-height: 55vh;
     text-align: center;
     box-sizing: border-box;
-
-
 }
+
 .form-title{
     font-size: 2.5rem;
     text-decoration: underline;
@@ -234,6 +233,8 @@ html{
     margin-top: 10vh;
     height: 30vw;
     min-height: 400px;
+    min-width: 400px;
+    overflow: auto;
 }
 
 .stats-title{
@@ -282,10 +283,9 @@ html{
     width: 50%;
     padding: 0.75rem 0;
     font-size: 2rem;
-    margin-bottom: 15vh;
+    margin-bottom: 2vh;
     color: #FFFFFF;
 }
-
 
 .shop-button:hover{
     background-color: #eab24a;
@@ -338,3 +338,111 @@ html{
     color: #444444;
     font-size: 1.2rem;
 }
+
+.shop-section{
+    margin-top: 20vh;
+}
+
+.shop-title{
+    font-size: 4rem;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 5vh;
+}
+
+.shop-items-grid{
+    display: grid;
+    gap: 5vw;
+    grid-template-columns: repeat(auto-fit, minmax(max(250px, 28%), 1fr));
+    margin-top: 5vh;
+    width: 80%;
+    margin: 5vh auto 0;
+}
+
+.shop-item-div{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+    border: solid 2px #E5A93C;
+    height: auto;
+    padding-bottom: 2rem;
+    flex: 2;
+}
+
+.shop-item-title{
+    font-size: 2.5rem;
+    margin: 2rem 0 2rem 0;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.shop-item-img{
+    width: 70%;
+    margin: auto 0;
+    padding-bottom: 2rem;
+
+}
+
+.shop-item-hours{
+    color: #626262;
+    font-size: 1.5rem;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 1rem;
+    margin-top: auto;
+    max-width: 80%;
+}
+
+.buy-button{
+    background-color: #E5A93C;
+    box-shadow: 0 0.5rem 0 0 #BC831A;
+    color: #ffffff;
+    border: none;
+    border-radius: 1rem;
+    width: 50%;
+    padding: 0.7rem 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.buy-button:hover{
+    background-color: #eab24a;
+    cursor: pointer;
+}
+
+.buy-button:active{
+    box-shadow: none;
+    transform: translateY(0.5rem);
+}
+
+.disabled-buy-button{
+    background-color: #999897;
+    box-shadow: 0 0.5rem 0 0 #484848;
+    color: #ffffff;
+    border: none;
+    border-radius: 1rem;
+    width: 50%;
+    padding: 0.7rem 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.disabled-buy-button:hover{
+    cursor: not-allowed;
+}
+
+.counter{
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    background-color: #5c4f36;
+    border: solid 2px #E5A93C;
+    color: #E5A93C;
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.8rem;
+}
+
