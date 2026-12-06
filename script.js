@@ -111,18 +111,30 @@ earnButton.addEventListener("click", (event) => {
     parsedUserData.hours += 1;
     localStorage.setItem("userData", JSON.stringify(parsedUserData));
     stats()
+    animateEarn()
 });
+
+function animateEarn(){
+    document.getElementById("plusOne").textContent = "+" + parsedUserData.hours
+    document.getElementById("plusOne").style.display = "block";
+    document.getElementById("plusOne").style.animation = "none";
+    document.getElementById("plusOne").offsetHeight;
+    document.getElementById("plusOne").style.animation = "fade 0.25s forwards"
+}
 
 //Updating stats
 function stats(){
     document.getElementById("nameStat").textContent = parsedUserData.name;
     document.getElementById("hours").textContent = parsedUserData.hours;
-    document.getElementById("hoursCounter").textContent = parsedUserData.hours;
+    document.getElementById("hoursCounter").textContent = "Balance: " + parsedUserData.hours + "h";
 }
 
 stats()
 
+document.getElementById("shopButton").addEventListener("click", (event) => {
+    document.getElementById("shopSection").scrollIntoView({behavior:"smooth"});
 
+})
 
 
 

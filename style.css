@@ -260,7 +260,7 @@ html{
     border-radius: 8px;
     color: #E5A93C;
     text-align: left;
-    font-size: 1.3rem;
+    font-size: 1.8rem;
     padding: 1rem 0.5rem;
     width: 100%;
     margin: 0;
@@ -269,7 +269,7 @@ html{
 .stat-description{
     padding: 0;
     margin: 0;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     transform: translateX(-0.5rem);
     color: #999999;
 }
@@ -446,3 +446,20 @@ html{
     font-size: 1.8rem;
 }
 
+
+.plusone{
+    font-size: 4rem;
+    color: #E5A93C;
+    animation: fade 0.5s ease-out 0s 1 normal forwards;
+}
+
+@keyframes fade {
+    0%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(-20px);
+    }   
+}

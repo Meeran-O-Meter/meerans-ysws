@@ -223,3 +223,25 @@ And the earning logic's all done! I'm suprised it was this easy, but I guess it'
 
 Love,
 Meeran
+
+
+# 6 December 2026
+## Earning hours
+
+
+Soo...I totally got sidetracked.
+
+1. The shop button in the stats container never linked to the shop, so I added an eventListener to it and redirected to the shopSection using its id.
+2. The earn button was looking a little bland, so I added an element in the earnDiv that shows +1 every time it's pressed.
+3. Well it'd be boring if it just showed and went without a show yeah? I went ahead and added this site's first animation, where the text fades, and has a y-translation of -20px.
+4. Then, I had to trigger this animation every time the button was pressed, and I made a function for it for literally no reason, teheh. Whatchu gonna do about it?
+5. I learnt something really interesting though. If I want the animation to replay everytime, I can first set the animation to none after the first play, and then use .heightOffset on the text element so the browser reflows, and then notices the change in the animation.
+6. This worked out really well, it's very pretty. I then, had a stroke of genius, and changed the "+1" to the existing hours counter. Muehehehe, now praise me.
+
+
+This is it! I'll do the actual thing I was meant to in the next one, bleh. See ya in za next one.
+
+<video controls src="./ScreenRecording Proof/Animation Earn Button.mov" title="Tada"></video>
+
+Love,
+Meeran
