@@ -241,7 +241,6 @@ Soo...I totally got sidetracked.
 
 This is it! I'll do the actual thing I was meant to in the next one, bleh. See ya in za next one.
 
-<video controls src="./ScreenRecording Proof/Animation Earn Button.mov" title="Tada"></video>
 
 Love,
 Meeran
