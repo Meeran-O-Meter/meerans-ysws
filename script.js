@@ -102,6 +102,26 @@ signInForm.addEventListener("submit", (event) => {
 });
 
 
+//Earn Button Logic sigh
+const userData = localStorage.getItem("userData");
+const parsedUserData = JSON.parse(userData);
+const earnButton = document.getElementById("earnButton");
+
+earnButton.addEventListener("click", (event) => {
+    parsedUserData.hours += 1;
+    localStorage.setItem("userData", JSON.stringify(parsedUserData));
+    stats()
+});
+
+//Updating stats
+function stats(){
+    document.getElementById("nameStat").textContent = parsedUserData.name;
+    document.getElementById("hours").textContent = parsedUserData.hours;
+    document.getElementById("hoursCounter").textContent = parsedUserData.hours;
+}
+
+stats()
+
 
 
 

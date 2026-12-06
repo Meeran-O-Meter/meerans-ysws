@@ -202,3 +202,24 @@ I'll fix up the stats in the next one, pinky promise.
 
 Love,
 Meeran
+
+
+# 6 December 2026
+## Earning hours
+
+Gah, the phantom token is totally working, I wasn't even planning to code. 10/10 move Stelle.
+This was much easier to implement than I thought! I first updated the stats:
+
+1. I parsed userData
+2. I accessed the hours object inside it and strigified it.
+3. I set the textContent for the balance element and the hours stat in the stat box to said userData.hours.
+4. The name is not to be forgotten! Since I already created a constant for the parsed userData, I made a stats function and added all the stats code to it. Then, just like the hours elements, I set the element's text content to parsedUserData.name. Fun stuff.
+5. I called the stats function 2 times so far, one outside any functions, and one inside the earning button's eventListener.
+6. The earning button's eventListener duh. I did 3 things there; increment parsedUserData.hours, renew the data in localStorage using setItem(), stringifying it first, and calling the stats() function.
+
+And the earning logic's all done! I'm suprised it was this easy, but I guess it's just a counter when it boils down eh? Next, I'll add eventListeners to all 6 items and reduce the hours balance after something's purchased. See ya.
+
+![image](https://cdn.hackclub.com/01a24be9-738a-7d56-b3cc-4602fb396ac8/paste-1796569919946.png)
+
+Love,
+Meeran
