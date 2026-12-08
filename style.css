@@ -17,12 +17,12 @@ body{
 .home-container{
     width: 90%;
     margin: auto;
-    padding-bottom: 25vh;
+    padding-bottom: 35vh;
 }
 
 .home-title{
     text-align: center;
-    font-size: 3rem;
+    font-size: 5rem;
 }
 
 .intro-containers{
@@ -44,13 +44,13 @@ body{
 .container-title{
     align-self: center;
     text-decoration: underline;
-    font-size: 1.7rem;
+    font-size: 2rem;
 }
 
 .container-description{
     justify-self: center;
     color: #e0dfdf;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     width: 90%;
 }
 

@@ -292,3 +292,20 @@ See ya, in the next one.
 ![image](https://cdn.hackclub.com/01a25656-01aa-7346-9ab3-b0c8007d6b95/paste-1796744803905.png)
 Love,
 Meeran
+
+
+# 8 December
+Dammit, I totally forgot to hide the shop when the user isn't logged in... I had to unship this grrr
+
+I went ahead and made the if statement in the loggedIn() to have an else function, rather than the if (isLoggedIn === "false") that was here, since if the user hasn't submitted a form yet, the loggedIn variable doesn't exist yet.
+Then, it was simple work since all I had to do was hide the shop section completely
+I finally changed the styling for the intro boxes in the sign in/up sections, and we're done, again. 
+
+It feels wrong to stop this journal.md without the usual, so here goes:
+
+And that's Meeran's YSWS all done! I still can't believe it's finished.
+See ya, in the next one.
+
+
+Love,
+Meeran

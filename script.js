@@ -13,11 +13,14 @@ function LoggedIn(){
     if (isLoggedIn === "true"){
         document.getElementById("main").style.display = "none";
         document.getElementById("home").style.display = "block";
-    };
-    if (isLoggedIn === "false"){
+        document.getElementById("shopSection").style.display = "block";
+    }
+    else {
         document.getElementById("main").style.display = "block";
         document.getElementById("home").style.display = "none";
+        document.getElementById("shopSection").style.display = "none";
     };
+
 }
 
 
