@@ -261,7 +261,7 @@ html{
     color: #E5A93C;
     text-align: left;
     font-size: 1.8rem;
-    padding: 1rem 0.5rem;
+    padding: 1rem 1rem;
     width: 100%;
     margin: 0;
 }
@@ -270,7 +270,7 @@ html{
     padding: 0;
     margin: 0;
     font-size: 1.2rem;
-    transform: translateX(-0.5rem);
+    transform: translateX(-1rem);
     color: #999999;
 }
 
@@ -462,4 +462,58 @@ html{
         opacity: 0;
         transform: translateY(-20px);
     }   
+}
+
+
+.balance-reduced{
+    font-size: 8rem;
+    position: fixed;
+    color: #c33c39;
+    z-index: 1000;
+    width: fit-content;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: fade-out 0.5s ease-out 0s 1 normal forwards;
+}
+
+
+@keyframes fade-out {
+    0%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(20px);
+    }   
+}
+
+.count-down-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5vh auto;
+    gap: 0;
+}
+
+.count-down-p-1{
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.count-down{
+    font-size: 4.2rem;
+    color: #E5A93C;
+    padding: 0;
+    margin: 0;
+}
+
+.count-down-p-2{
+    margin: 0;
+    padding: 0;
+    color: #444444;
+    font-size: 1.6rem;
 }

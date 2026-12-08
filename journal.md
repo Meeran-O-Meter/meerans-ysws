@@ -228,7 +228,6 @@ Meeran
 # 6 December 2026
 ## Earning hours
 
-
 Soo...I totally got sidetracked.
 
 1. The shop button in the stats container never linked to the shop, so I added an eventListener to it and redirected to the shopSection using its id.
@@ -242,5 +241,54 @@ Soo...I totally got sidetracked.
 This is it! I'll do the actual thing I was meant to in the next one, bleh. See ya in za next one.
 
 
+Love,
+Meeran
+
+# 6 December 2026
+## Reducing hours when item's bought
+
+
+Here goes nothing (my sanity).
+
+# 8 December 2026
+
+Gah I'm dying im minute for minute for the phantom token, and I don't. have much time till I have to spin it.
+
+Here's what I got done:
+
+1. I made ids assigned to each "buy" button and used them to calculate each price.
+2. Adding an event listener to it, I went ahead and reduced the hours manually inside the function. 
+3. I realized it was quite bland, so I decided to reuse the element I made for the earn button, where inside the spent hours function the color was changed to red, and the text switches to the minus sign + price of the item bought. I reused the animation made for the earning one, except that this one faded downwards instead of upwards. I really like how it turned out!
+4. Then, I made sure to call stats in the eventListener() of course, since the balance was to be reduced everytime something was bought.
+5. Finally, I made sure to trigger the animation every time the button was pressed.
+6. I lied, THIS is the final thing: I also went ahead and made an alert pop up if the item trying to be bought is less than what you currently have. I'm planning to polish it a little more in the time ahead.
+
+
+I forgot to log all this on the 6th, so now we're on the 8th.
+Then today, I went ahead and made the last piece of the project:  The countdown till I'm 19. 
+
+*HTML:*
+1. A coundown div storing the title-1, the actual countdown element and title-2
+
+
+*CSS:*
+1. I styled the container to be centered, with a flex display and column direction. I finally aligned the items to the center, and went ahead and set the gap to 0.
+2. I styled the "ENDS IN" text to be white and a little less big than the countdown, reducing the margin and padding as well.
+3. I styled the actual countdown to be yellow and bigger, with no paddings and margin
+4. I styled the text below ("Ends when I'm 19") to be grey and smaller, with no--man you know the drill by now
+
+
+*JS:*
+1. This is where the fun happened. I went ahead and made an interval running every second for the counter (obviously)
+2. I added an if statement to check if the countdown was less or equal to zero. If that was the case, the textcontent of the countdown was set to a message showing the YSWS was done
+3. Then, I had to calculate the time left yeah? The first step was to add the target Data, my birthday in 2030, and then a variable for the current time.
+4. Using these 2 variables, i calculated the distance between (the variable time left) and then worked on converting that to days, hours and minutes.
+5. Then came the tough part. Gah, I hate working in milliseconds. I went ahead and divided distance by the amount of milliseconds for a day
+6. Then, I used modulus and math.floor for the rest, i.e hours, minutes, seconds, days.
+7. I took all of the above times, and then strung em together with ":" between each, and set it to be the HTML textContent of the countdown.
+
+And that's Meeran's YSWS all done! I still can't believe it's finished.
+See ya, in the next one.
+![image](https://cdn.hackclub.com/01a25656-01aa-7346-9ab3-b0c8007d6b95/paste-1796744803905.png)
 Love,
 Meeran

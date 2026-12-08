@@ -110,6 +110,7 @@ const earnButton = document.getElementById("earnButton");
 earnButton.addEventListener("click", (event) => {
     parsedUserData.hours += 1;
     localStorage.setItem("userData", JSON.stringify(parsedUserData));
+    document.getElementById("hoursCounter").style.backgroundColor = "#5c4f36"
     stats()
     animateEarn()
 });
@@ -122,6 +123,13 @@ function animateEarn(){
     document.getElementById("plusOne").style.animation = "fade 0.25s forwards"
 }
 
+function animateSpent(){
+    document.getElementById("balanceElement").style.display = "block";
+    document.getElementById("balanceElement").style.animation = "none";
+    document.getElementById("balanceElement").offsetHeight;
+    document.getElementById("balanceElement").style.animation = "fade-out 0.5s forwards"
+}
+
 //Updating stats
 function stats(){
     document.getElementById("nameStat").textContent = parsedUserData.name;
@@ -131,11 +139,97 @@ function stats(){
 
 stats()
 
+
+//One must always redirect the lost (i.e direct them to the damn shop)
 document.getElementById("shopButton").addEventListener("click", (event) => {
     document.getElementById("shopSection").scrollIntoView({behavior:"smooth"});
-
 })
 
 
+//Now,for the most important part: The Shop Items(Final Arc)
+document.getElementById("blahaj").addEventListener("click", () => {
+    if (parsedUserData.hours >= 8){
+        parsedUserData.hours -= 8;
+        localStorage.setItem("userData", JSON.stringify(parsedUserData));
+        document.getElementById("balanceElement").textContent = "-" + 8 + "h";
+        animateSpent()
+        stats() 
+    }
+    else{
+        alert("Not enough hours kiddo!")
+    }
+  
+});
+
+document.getElementById("thinkpad").addEventListener("click", () => {
+    if (parsedUserData.hours >= 68){
+        parsedUserData.hours -= 68;
+        localStorage.setItem("userData", JSON.stringify(parsedUserData));
+        document.getElementById("balanceElement").textContent = "-" + 68 + "h";
+        animateSpent()
+        stats()  
+    }
+    else{
+        alert("Not enough hours kiddo!");
+    }
+});
+
+document.getElementById("money").addEventListener("click", () => {
+    if (parsedUserData.hours >= 2){
+        parsedUserData.hours -= 2;
+        localStorage.setItem("userData", JSON.stringify(parsedUserData));
+        document.getElementById("balanceElement").textContent = "-" + 2 + "h";
+        animateSpent()
+        stats()   
+    }
+    else{
+        alert("Not enough hours kiddo!");
+    }
+});
+
+document.getElementById("pat").addEventListener("click", () => {
+    if (parsedUserData.hours >= 150){
+        parsedUserData.hours -= 150;
+        localStorage.setItem("userData", JSON.stringify(parsedUserData));
+        document.getElementById("balanceElement").textContent = "-" + 150 + "h";
+        animateSpent()
+        stats()  
+    }
+    else{
+        alert("Not enough hours kiddo!");
+    } 
+});
+
+
+document.getElementById("love").addEventListener("click", () => {
+    document.getElementById("balanceElement").style.color = "#39c339";
+    document.getElementById("balanceElement").textContent = "Accepted <3";
+    animateSpent()
+    stats()
+    setTimeout(() => {
+        document.getElementById("balanceElement").style.color = "#c33c39";
+    }, 1000); 
+});
+
+
+
+setInterval(() =>{
+    const birthDay = new Date("March 24, 2030 23:59:59").getTime();
+    const now = Date.now()
+    const timeLeft = birthDay - now
+
+    if (timeLeft <= 0){
+        document.getElementById("countdown").textContent = "Damn, it's already over huh";
+        return
+    }
+
+    const days = Math.floor(timeLeft/ (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24) / (1000 * 60 * 60)));
+    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000*60));
+    const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").textContent = days + ":" + hours + ":" + minutes + ":" + seconds ;
+
+},1000)
 
 
