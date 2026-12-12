@@ -133,6 +133,9 @@ function animateSpent(){
 
 //Updating stats
 function stats(){
+    if (!parsedUserData){
+        return
+    }
     document.getElementById("nameStat").textContent = parsedUserData.name;
     document.getElementById("hours").textContent = parsedUserData.hours;
     document.getElementById("hoursCounter").textContent = "Balance: " + parsedUserData.hours + "h";
