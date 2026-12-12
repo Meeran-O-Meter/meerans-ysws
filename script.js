@@ -20,7 +20,6 @@ function LoggedIn(){
         document.getElementById("home").style.display = "none";
         document.getElementById("shopSection").style.display = "none";
     };
-
 }
 
 
@@ -103,7 +102,6 @@ signInForm.addEventListener("submit", (event) => {
     window.location.reload();
 
 });
-
 
 //Earn Button Logic sigh
 const userData = localStorage.getItem("userData");
@@ -215,7 +213,6 @@ document.getElementById("love").addEventListener("click", () => {
 });
 
 
-
 setInterval(() =>{
     const birthDay = new Date("March 24, 2030 23:59:59").getTime();
     const now = Date.now()
@@ -234,5 +231,3 @@ setInterval(() =>{
     document.getElementById("countdown").textContent = days + ":" + hours + ":" + minutes + ":" + seconds ;
 
 },1000)
-
-
