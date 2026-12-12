@@ -32,3 +32,19 @@ _Sigh. If only you could earn hours in a YSWS as easily and quickly as pressing 
 -Press a button, earn hours, and redeem them in the shop for hard-earned prizes. Be quick! There's a few items you won't find in other ysws!
 
 Ends in ~1203 days days, when I'm 18.
+
+
+### What's it made in?
+-HTML, CSS, JS! That's it, and no AI, I hate that guy :\
+
+### Who's it open to?
+-Any fellow idiots who likes clicking and being lazy without getting any benefits!
+
+### Stuff I learned making this
+-Lemme tell you, a LOT. I learned the basics of localStorage, and Objects in JS. Auth, despite it being a joke website with no real backend, made me learn how to verify passwords, usernames, and more. I learned new cool animations, and leveled up my flex(CSS unfortunately) skills. It was awesome seeing this come to life with hella loads of new stuff learnt.
+
+
+### How do I run it?
+Nothing much man, a device costing a MINIMUM of 10 human souls (I'm kidding!). All you need, is a device (preferably a desktop) with internet connection and a browser. Along with a liiiiiiil bit of delusion :)
+
+This project is licensed under the MIT License. See the LICENSE.md file for details
